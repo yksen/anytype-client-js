@@ -1,0 +1,54 @@
+{
+  "name": "anytype-client",
+  "version": "1.0.0",
+  "description": "A pure JavaScript client for the Anytype API, generated from the OpenAPI specification.",
+  "main": "index.js",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./AnytypeClient.js",
+    "./core/*": "./core/*.js",
+    "./models/*": "./models/*.js",
+    "./services/*": "./services/*.js"
+  },
+  "files": [
+    "index.js",
+    "AnytypeClient.js",
+    "core/",
+    "models/",
+    "services/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "webpack --config webpack.config.js",
+    "build:dev": "webpack --mode development --config webpack.config.js"
+  },
+  "keywords": [
+    "anytype",
+    "api",
+    "client",
+    "javascript",
+    "sdk",
+    "anytype-api",
+    "rest-client"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yksen/anytype-client-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yksen/anytype-client-js/issues"
+  },
+  "homepage": "https://github.com/yksen/anytype-client-js#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "terser-webpack-plugin": "^5.3.16",
+    "webpack": "^5.104.1",
+    "webpack-cli": "^6.0.1"
+  }
+}
